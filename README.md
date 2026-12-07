@@ -1,5 +1,7 @@
 # SVAROG
 
+![Revisión de código](https://github.com/AltdorfDev/SVAROG_WEB_SITE_PROJECT/actions/workflows/revision-codigo.yml/badge.svg)
+
 Sitio web interno para centralizar la gestión de **historias de usuario, pruebas y despliegues de software** en equipos de desarrollo del sector automotriz. Reúne en un solo tablero lo que hoy suele estar disperso en notas, archivos y herramientas desconectadas.
 
 ![Versión](https://img.shields.io/badge/versión-v0.2-blue)
