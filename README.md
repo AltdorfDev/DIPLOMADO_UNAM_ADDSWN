@@ -7,14 +7,27 @@ Sitio web interno para centralizar la gestión de **historias de usuario, prueba
 ![PHP](https://img.shields.io/badge/PHP-PDO-777BB4)
 ![MySQL](https://img.shields.io/badge/MySQL-MariaDB-4479A1)
 
-## Versión 0.2
+## Versión actual: v0.2
 
-Esta versión cierra el **Módulo 4** del proyecto y deja funcionando:
+| Versión           | Descripción                                                                                                                                                                                                            |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **v0.1**          | Primera interfaz del proyecto: una vista mínima, sin CRUD, creada para comprobar cómo funcionaba la base de datos.                                                                                                     |
+| **v0.2** (actual) | Cierra el **Módulo 4**: conexión a la base de datos mediante PDO, CRUD completo de historias de usuario, interfaz sencilla (tablero, lista y formularios), inicio de sesión, permisos por rol y bitácora de actividad. |
 
-- **Conexión a la base de datos** mediante PDO.
-- **Operaciones CRUD** completas sobre las historias de usuario.
-- **Interfaz sencilla** con tablero, lista y formularios.
-- **Seguridad básica**: inicio de sesión, permisos por rol y bitácora de actividad.
+## Módulos del sitio
+
+El sitio completo tendrá ocho módulos. La versión 0.2 implementa el Módulo 4 y deja avances parciales en los tres primeros.
+
+| Módulo                      | Descripción                                                                                            | Estado                                                             |
+| --------------------------- | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------ |
+| **1. Inicio de sesión**     | Acceso con usuario y contraseña, primer acceso con cambio de contraseña y recuperación de contraseña.  | Parcial (falta la recuperación)                                    |
+| **2. Tablero**              | Vista de las historias por estado, con alertas por color y filtros por responsable, prioridad y fecha. | Parcial (faltan filtros y banner de avisos)                        |
+| **3. Historias de usuario** | Crear, consultar, editar y eliminar historias, con comentarios y archivos adjuntos.                    | Parcial (CRUD listo; faltan comentarios y adjuntos desde el sitio) |
+| **4. Pruebas**              | Registrar resultados de pruebas, consultar su historial y revisar las fallidas pendientes.             | Pendiente                                                          |
+| **5. Despliegues**          | Autorizar (solo el líder de proyecto), registrar y consultar el historial de despliegues.              | Pendiente                                                          |
+| **6. Reportes**             | Avance general, resultados de pruebas, despliegues realizados y tareas vencidas o próximas a vencer.   | Pendiente                                                          |
+| **7. Administración**       | Gestión de usuarios, roles y permisos, bitácora de actividad y configuración de alertas.               | Pendiente                                                          |
+| **8. Mi cuenta**            | Perfil, cambio de contraseña y cierre de sesión.                                                       | Parcial (falta el perfil)                                          |
 
 ## Funcionalidades
 
@@ -61,10 +74,16 @@ Los permisos se cargan al iniciar sesión y se verifican en cada página protegi
 
 ## Tecnologías
 
+**En uso (v0.2)**
+
 - **Lenguaje:** PHP con PDO (requiere 7.4 o superior; desarrollado y probado en 8.5)
 - **Base de datos:** MySQL 5.7 / 8.x o MariaDB
-- **Frontend:** HTML5 y CSS3 (diseño adaptable, sin frameworks)
+- **Frontend:** HTML5 y CSS3 puros, con diseño adaptable y sin frameworks
 - **Entorno local:** XAMPP
+
+**Planeado**
+
+- **Frontend:** incorporar JavaScript y un framework o librería de interfaz ligera (como Bootstrap o similar). La elección está por definirse.
 
 ## Estructura del proyecto
 
@@ -118,9 +137,15 @@ Ya implementado: conexión a la base de datos, autenticación con roles y permis
 - Recuperación de contraseña, perfil de usuario, filtros en el tablero y banner de avisos.
 - Comentarios y archivos adjuntos desde el sitio.
 - Módulos de pruebas, despliegues (con autorización del líder), reportes y administración.
-- Elección e integración de un framework ligero de JavaScript.
+- Alta de usuarios con sus respectivos roles, a cargo de un rol nuevo o de uno existente actualizado (por definir).
+- Elección e integración de JavaScript y un framework o librería de interfaz para el frontend.
 - Rediseño de la interfaz (menú lateral, buscador y notificaciones) con la identidad visual definitiva.
 - Endurecimiento para publicación: usuario de base de datos con privilegios mínimos, HTTPS y respaldos.
+- Y mucho más: esta lista es solo el comienzo y el proyecto seguirá creciendo con nuevas funcionalidades.
+
+## Visión a futuro
+
+Una vez concluido el diplomado, el proyecto seguirá evolucionando. Una de las ideas es una **gráfica en forma de red neuronal** que conecte tareas, proyectos, personas, objetivos y departamentos, para ver de un vistazo cómo se relaciona el trabajo de toda la organización. Además hay otras ideas en consideración que se irán sumando al repositorio.
 
 ## Licencia
 
