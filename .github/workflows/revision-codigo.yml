@@ -1,0 +1,115 @@
+name: Revisión de código
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  php:
+    name: PHP (sintaxis)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"   # Ajusta a la versión 8.x que uses en tu entorno
+
+      - name: Revisar la sintaxis de todos los .php (recursivo)
+        run: |
+          find . -type f -name "*.php" \
+            -not -path "./.git/*" -not -path "./vendor/*" -not -path "./node_modules/*" -print0 \
+            | xargs -0 -r -n1 php -l > /tmp/php-lint.txt 2>&1 \
+            || { grep -v "^No syntax errors" /tmp/php-lint.txt; exit 1; }
+          echo "Archivos PHP revisados: $(grep -c '^No syntax errors' /tmp/php-lint.txt)"
+
+  frontend:
+    name: HTML, CSS y JavaScript
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Revisar HTML (htmlhint)
+        run: |
+          archivos=$(find . -type f -name "*.html" -not -path "./.git/*" -not -path "./node_modules/*")
+          if [ -z "$archivos" ]; then
+            echo "No hay archivos .html; se omite esta revisión."
+          else
+            npx --yes htmlhint $archivos
+          fi
+
+      - name: Revisar CSS (stylelint)
+        if: ${{ !cancelled() }}
+        run: |
+          cat > /tmp/stylelintrc.json <<'EOF'
+          {
+            "rules": {
+              "block-no-empty": true,
+              "color-no-invalid-hex": true,
+              "declaration-block-no-duplicate-properties": true,
+              "no-duplicate-selectors": true,
+              "property-no-unknown": true,
+              "selector-pseudo-class-no-unknown": true,
+              "unit-no-unknown": true
+            }
+          }
+          EOF
+          npx --yes stylelint@16 --config /tmp/stylelintrc.json --allow-empty-input "**/*.css"
+
+      - name: Revisar la sintaxis de JavaScript
+        if: ${{ !cancelled() }}
+        run: |
+          find . -type f -name "*.js" \
+            -not -path "./.git/*" -not -path "./node_modules/*" -print0 \
+            | xargs -0 -r -n1 node --check
+          echo "Revisión de JavaScript terminada."
+
+  sql:
+    name: SQL (importación en MySQL)
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Importar los scripts (estructura primero, datos después)
+        run: |
+          estructura=$(find . -type f -name "*.sql" -not -iname "*datos*" -not -path "./.git/*" | sort)
+          datos=$(find . -type f -name "*.sql" -iname "*datos*" -not -path "./.git/*" | sort)
+          if [ -z "$estructura$datos" ]; then
+            echo "El repositorio no contiene scripts .sql; no hay nada que validar."
+            exit 0
+          fi
+          for f in $estructura $datos; do
+            echo "Importando $f"
+            mysql -h 127.0.0.1 -u root --default-character-set=utf8mb4 < "$f"
+          done
+
+      - name: Verificar la base de datos importada
+        run: |
+          existe=$(mysql -h 127.0.0.1 -u root -N -e "SELECT COUNT(*) FROM information_schema.schemata WHERE schema_name='gestor_historias'")
+          if [ "$existe" = "0" ]; then
+            echo "No se creó la base gestor_historias; se omite la verificación."
+            exit 0
+          fi
+          tablas=$(mysql -h 127.0.0.1 -u root -N -e "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema='gestor_historias' AND table_type='BASE TABLE'")
+          echo "Tablas encontradas: $tablas"
+          if [ "$tablas" -ne 15 ]; then
+            echo "::error::Se esperaban 15 tablas y hay $tablas."
+            exit 1
+          fi
+          mysql -h 127.0.0.1 -u root gestor_historias -e "SELECT COUNT(*) AS filas_tablero FROM v_tablero"
