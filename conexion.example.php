@@ -1,7 +1,7 @@
 <?php
 $servidor = 'localhost';
 $baseDatos = 'gestor_historias';
-$usuarioBd = '<USUARIO>'; $claveBd = '<PASSWORD>'; 
+$usuarioBd = '<USER>'; $claveBd = '<PASSWORD>'; 
 
 $dsn = "mysql:host=$servidor;dbname=$baseDatos;charset=utf8mb4";
 
