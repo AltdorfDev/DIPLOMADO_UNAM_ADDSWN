@@ -1,5 +1,5 @@
 <p align="center">
-<img width="1344" height="756" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/dc49a483-50a9-45ca-8dfe-41980edeee72" />
+<img width="1344" height="756" alt="watermarked_img_17591842274835237768" src="https://github.com/user-attachments/assets/79bd8f8b-2f5b-42f5-8e32-5d8103ba6acd" />
 </p>
 
 <h1 align="center">SVAROG</h1>
