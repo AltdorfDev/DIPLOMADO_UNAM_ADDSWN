@@ -159,6 +159,10 @@ SVAROG_WEB_SITE_PROJECT/
 
 > **Nota de seguridad:** el usuario administrador de MySQL solo es aceptable en desarrollo local. Antes de publicar el sitio, crea un usuario de base de datos con privilegios mínimos y saca las credenciales del código.
 
+## Documentación
+
+Este README ofrece un resumen del proyecto. La información ampliada está en la [Wiki del repositorio](https://github.com/AltdorfDev/SVAROG_WEB_SITE_PROJECT/wiki).
+
 ## Estado del desarrollo
 
 **Versión actual: `v0.2` · Módulo 4 completo.**
