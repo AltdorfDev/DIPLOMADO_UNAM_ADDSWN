@@ -1,13 +1,20 @@
-# SVAROG
+<h1 align="center">SVAROG</h1>
 
-![Revisión de código](https://github.com/AltdorfDev/SVAROG_WEB_SITE_PROJECT/actions/workflows/revision-codigo.yml/badge.svg)
+<p align="center">
+  Sitio web interno para centralizar la gestión de <strong>historias de usuario, pruebas y despliegues de software</strong> en equipos de desarrollo del sector automotriz.<br>
+  Reúne en un solo tablero lo que hoy suele estar disperso en notas, archivos y herramientas desconectadas.
+</p>
 
-Sitio web interno para centralizar la gestión de **historias de usuario, pruebas y despliegues de software** en equipos de desarrollo del sector automotriz. Reúne en un solo tablero lo que hoy suele estar disperso en notas, archivos y herramientas desconectadas.
-
-![Versión](https://img.shields.io/badge/versión-v0.2-blue)
-![Estado](https://img.shields.io/badge/Módulo%204-completo-brightgreen)
-![PHP](https://img.shields.io/badge/PHP-PDO-777BB4)
-![MySQL](https://img.shields.io/badge/MySQL-MariaDB-4479A1)
+<p align="center">
+  <img src="https://img.shields.io/badge/versión-v0.2-blue" alt="Versión v0.2">
+  <img src="https://img.shields.io/badge/Módulo%204-completo-brightgreen" alt="Módulo 4 completo">
+  <img src="https://img.shields.io/badge/PHP-PDO-777BB4?logo=php&logoColor=white" alt="PHP con PDO">
+  <img src="https://img.shields.io/badge/MySQL-MariaDB-4479A1?logo=mysql&logoColor=white" alt="MySQL o MariaDB">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?logo=xampp&logoColor=white" alt="XAMPP">
+  <img src="https://img.shields.io/badge/Claude-supported-D97757?logo=anthropic&logoColor=white" alt="Claude supported">
+</p>
 
 ## Versión actual: v0.2
 
@@ -152,3 +159,7 @@ Una vez concluido el diplomado, el proyecto seguirá evolucionando. Una de las i
 ## Licencia
 
 Todos los derechos reservados. El código no se publica bajo una licencia de código abierto.
+
+## Créditos
+
+Proyecto desarrollado con el apoyo de [Claude](https://claude.ai), el asistente de IA de Anthropic, en tareas de programación, documentación y revisión. <img src="https://img.shields.io/badge/Claude-supported-D97757?logo=anthropic&logoColor=white" alt="Claude supported" align="center">
