@@ -1,3 +1,7 @@
+<p align="center">
+<img width="1344" height="756" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/dc49a483-50a9-45ca-8dfe-41980edeee72" />
+</p>
+
 <h1 align="center">SVAROG</h1>
 
 <p align="center">
