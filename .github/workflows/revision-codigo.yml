@@ -17,7 +17,7 @@ jobs:
 
       - uses: shivammathur/setup-php@v2
         with:
-          php-version: "8.3"   # Ajusta a la versión 8.x que uses en tu entorno
+          php-version: "8.3" # Ajusta a la versión 8.x que uses en tu entorno
 
       - name: Revisar la sintaxis de todos los .php (recursivo)
         run: |
@@ -108,8 +108,8 @@ jobs:
           fi
           tablas=$(mysql -h 127.0.0.1 -u root -N -e "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema='gestor_historias' AND table_type='BASE TABLE'")
           echo "Tablas encontradas: $tablas"
-          if [ "$tablas" -ne 15 ]; then
-            echo "::error::Se esperaban 15 tablas y hay $tablas."
+          if [ "$tablas" -lt 15 ]; then
+            echo "::error::Se esperaban al menos 15 tablas y hay $tablas."
             exit 1
           fi
           mysql -h 127.0.0.1 -u root gestor_historias -e "SELECT COUNT(*) AS filas_tablero FROM v_tablero"

@@ -145,6 +145,16 @@ Ya implementado: conexión a la base de datos, autenticación con roles y permis
 - Endurecimiento para publicación: usuario de base de datos con privilegios mínimos, HTTPS y respaldos.
 - Y mucho más: esta lista es solo el comienzo y el proyecto seguirá creciendo con nuevas funcionalidades.
 
+Además de las mejoras de alerta, panel de atención y reprogramación con historial (seguimiento en la pestaña **Issues**), se planean tres funciones más, en este orden:
+
+| Orden | Función                                                                    | Qué hará                                                                                                                               | Requisitos previos                                                                    | Estado   |
+| ----- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | -------- |
+| 1     | **Notificaciones dentro del sitio** (ícono de avisos)                      | Avisará cuando una historia venza, cuando falten 3 días para su fecha límite y cuando una prueba falle; cada aviso se marca como leído | Panel de atención y motivo de la alerta; tabla nueva de notificaciones                | Planeado |
+| 2     | **Resumen de vencidas para el líder de proyecto y gerencia** (reporte 6.4) | Mostrará las historias vencidas y próximas a vencer, con un indicador de cumplimiento de fechas                                        | Módulo de reportes (nodos 6.1 a 6.4)                                                  | Planeado |
+| 3     | **Correo automático de vencidas**                                          | Enviará por correo el resumen de historias vencidas a los responsables y al líder                                                      | Servidor de correo y tarea programada en el servidor; notificaciones dentro del sitio | Planeado |
+
+Las funciones se desarrollan por bloques de planeación (sprints) y cada una se abre como un issue antes de iniciarse.
+
 ## Visión a futuro
 
 Una vez concluido el diplomado, el proyecto seguirá evolucionando. Una de las ideas es una **gráfica en forma de red neuronal** que conecte tareas, proyectos, personas, objetivos y departamentos, para ver de un vistazo cómo se relaciona el trabajo de toda la organización. Además hay otras ideas en consideración que se irán sumando al repositorio.
