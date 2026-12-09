@@ -20,6 +20,10 @@
   <img src="https://img.shields.io/badge/Claude-supported-D97757?logo=anthropic&logoColor=white" alt="Claude supported">
 </p>
 
+<p align="center">
+<img width="1344" height="756" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/5f81243b-0a72-4abc-851f-24b564941184" />
+</p>
+
 ## Versión actual: v0.2
 
 | Versión           | Descripción                                                                                                                                                                                                            |
