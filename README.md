@@ -1,13 +1,28 @@
-# SVAROG
+<p align="center">
+<img width="1344" height="756" alt="watermarked_img_17591842274835237768" src="https://github.com/user-attachments/assets/79bd8f8b-2f5b-42f5-8e32-5d8103ba6acd" />
+</p>
 
-![Revisión de código](https://github.com/AltdorfDev/SVAROG_WEB_SITE_PROJECT/actions/workflows/revision-codigo.yml/badge.svg)
+<h1 align="center">SVAROG</h1>
 
-Sitio web interno para centralizar la gestión de **historias de usuario, pruebas y despliegues de software** en equipos de desarrollo del sector automotriz. Reúne en un solo tablero lo que hoy suele estar disperso en notas, archivos y herramientas desconectadas.
+<p align="center">
+  Sitio web interno para centralizar la gestión de <strong>historias de usuario, pruebas y despliegues de software</strong> en equipos de desarrollo del sector automotriz.<br>
+  Reúne en un solo tablero lo que hoy suele estar disperso en notas, archivos y herramientas desconectadas.
+</p>
 
-![Versión](https://img.shields.io/badge/versión-v0.2-blue)
-![Estado](https://img.shields.io/badge/Módulo%204-completo-brightgreen)
-![PHP](https://img.shields.io/badge/PHP-PDO-777BB4)
-![MySQL](https://img.shields.io/badge/MySQL-MariaDB-4479A1)
+<p align="center">
+  <img src="https://img.shields.io/badge/versión-v0.2-blue" alt="Versión v0.2">
+  <img src="https://img.shields.io/badge/Módulo%204-completo-brightgreen" alt="Módulo 4 completo">
+  <img src="https://img.shields.io/badge/PHP-PDO-777BB4?logo=php&logoColor=white" alt="PHP con PDO">
+  <img src="https://img.shields.io/badge/MySQL-MariaDB-4479A1?logo=mysql&logoColor=white" alt="MySQL o MariaDB">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?logo=xampp&logoColor=white" alt="XAMPP">
+  <img src="https://img.shields.io/badge/Claude-supported-D97757?logo=anthropic&logoColor=white" alt="Claude supported">
+</p>
+
+<p align="center">
+<img width="1344" height="756" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/3125538f-8aa9-46ce-ab6f-83e92bcb3c89" />
+</p>
 
 ## Versión actual: v0.2
 
@@ -16,20 +31,32 @@ Sitio web interno para centralizar la gestión de **historias de usuario, prueba
 | **v0.1**          | Primera interfaz del proyecto: una vista mínima, sin CRUD, creada para comprobar cómo funcionaba la base de datos.                                                                                                     |
 | **v0.2** (actual) | Cierra el **Módulo 4**: conexión a la base de datos mediante PDO, CRUD completo de historias de usuario, interfaz sencilla (tablero, lista y formularios), inicio de sesión, permisos por rol y bitácora de actividad. |
 
-## Módulos del sitio
+## Módulos del proyecto
 
-El sitio completo tendrá ocho módulos. La versión 0.2 implementa el Módulo 4 y deja avances parciales en los tres primeros.
+El desarrollo sigue cinco módulos de trabajo. Cada uno aporta una parte del sitio.
 
-| Módulo                      | Descripción                                                                                            | Estado                                                             |
-| --------------------------- | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------ |
-| **1. Inicio de sesión**     | Acceso con usuario y contraseña, primer acceso con cambio de contraseña y recuperación de contraseña.  | Parcial (falta la recuperación)                                    |
-| **2. Tablero**              | Vista de las historias por estado, con alertas por color y filtros por responsable, prioridad y fecha. | Parcial (faltan filtros y banner de avisos)                        |
-| **3. Historias de usuario** | Crear, consultar, editar y eliminar historias, con comentarios y archivos adjuntos.                    | Parcial (CRUD listo; faltan comentarios y adjuntos desde el sitio) |
-| **4. Pruebas**              | Registrar resultados de pruebas, consultar su historial y revisar las fallidas pendientes.             | Pendiente                                                          |
-| **5. Despliegues**          | Autorizar (solo el líder de proyecto), registrar y consultar el historial de despliegues.              | Pendiente                                                          |
-| **6. Reportes**             | Avance general, resultados de pruebas, despliegues realizados y tareas vencidas o próximas a vencer.   | Pendiente                                                          |
-| **7. Administración**       | Gestión de usuarios, roles y permisos, bitácora de actividad y configuración de alertas.               | Pendiente                                                          |
-| **8. Mi cuenta**            | Perfil, cambio de contraseña y cierre de sesión.                                                       | Parcial (falta el perfil)                                          |
+| Módulo | Enfoque | Estado |
+|---|---|---|
+| **1. Fundamentos** | Conceptos básicos de diseño y programación web, glosario para ampliar el vocabulario técnico y bases del proyecto práctico. | Completado |
+| **2. Metodología y planeación** | Metodologías de desarrollo de sitios, cronograma de actividades, requerimientos del cliente, encuestas y bocetos de las pantallas. | Completado |
+| **3. Diseño visual** | Maquetación de las pantallas bocetadas en el módulo anterior y diseño de elementos como botones, banners y tablas. Los gráficos definitivos se integran en el último módulo. | Completado |
+| **4. Base de datos y CRUD** | Formulario de historias de usuario y CRUD sobre una base de datos relacional en MySQL. Corresponde a la **v0.2**. | **Completado** |
+| **5. Integración final** | Integración del sitio con HTML, CSS, JavaScript y frameworks, encuestas de satisfacción y manual de usuario. | Siguiente |
+
+## Módulos funcionales del sitio
+
+El sitio completo tendrá ocho módulos. La v0.2 implementa el CRUD del Módulo 3 y deja avances parciales en otros.
+
+| Módulo | Descripción | Estado |
+|---|---|---|
+| **1. Inicio de sesión** | Acceso con usuario y contraseña, primer acceso con cambio de contraseña y recuperación de contraseña. | Parcial (falta la recuperación) |
+| **2. Tablero** | Vista de las historias por estado, con alertas por color y filtros por responsable, prioridad y fecha. | Parcial (faltan filtros y banner de avisos) |
+| **3. Historias de usuario** | Crear, consultar, editar y eliminar historias, con comentarios y archivos adjuntos. | Parcial (CRUD listo; faltan comentarios y adjuntos desde el sitio) |
+| **4. Pruebas** | Registrar resultados de pruebas, consultar su historial y revisar las fallidas pendientes. | Pendiente |
+| **5. Despliegues** | Autorizar (solo el líder de proyecto), registrar y consultar el historial de despliegues. | Pendiente |
+| **6. Reportes** | Avance general, resultados de pruebas, despliegues realizados y tareas vencidas o próximas a vencer. | Pendiente |
+| **7. Administración** | Gestión de usuarios, roles y permisos, bitácora de actividad y configuración de alertas. | Pendiente |
+| **8. Mi cuenta** | Perfil, cambio de contraseña y cierre de sesión. | Parcial (falta el perfil) |
 
 ## Funcionalidades
 
@@ -57,14 +84,16 @@ El sitio completo tendrá ocho módulos. La versión 0.2 implementa el Módulo 4
 
 **Permisos por rol**
 
-| Rol                  | Alcance                               |
-| -------------------- | ------------------------------------- |
-| Desarrollador        | Ver tablero, crear y editar historias |
-| Líder de proyecto    | Lo anterior y eliminar historias      |
-| Personal de sistemas | Ver tablero                           |
-| Gerencia             | Solo consulta                         |
+El modelo de datos define los permisos completos de cada rol. En la v0.2 solo están activos los que corresponden a funciones ya implementadas.
 
-Los permisos se cargan al iniciar sesión y se verifican en cada página protegida (respuesta 403 si el rol no corresponde).
+| Rol | Permisos definidos en el modelo | Activos en la v0.2 |
+|---|---|---|
+| **Desarrollador** | Ver tablero, crear y editar historias, registrar pruebas, registrar despliegues y ver reportes | Ver tablero, crear y editar historias |
+| **Líder de proyecto** | Lo del desarrollador, más eliminar historias y autorizar despliegues | Ver tablero, crear, editar y eliminar historias |
+| **Personal de sistemas** | Ver tablero y reportes, administrar usuarios (alta y asignación de roles y permisos), configurar alertas y consultar la bitácora | Ver tablero |
+| **Gerencia** | Ver tablero y reportes (solo lectura) | Ver tablero |
+
+Los permisos se cargan al iniciar sesión y se verifican en cada página protegida (respuesta 403 si el rol no corresponde). Las funciones de administración, pruebas, despliegues y reportes llegarán en versiones posteriores.
 
 **Seguridad**
 
@@ -87,7 +116,9 @@ Los permisos se cargan al iniciar sesión y se verifican en cada página protegi
 
 - **Frontend:** incorporar JavaScript y un framework o librería de interfaz ligera (como Bootstrap o similar). La elección está por definirse.
 
-## Estructura del proyecto
+## Estructura del proyecto (v0.2)
+
+Esta es la estructura de archivos de la versión 0.2; cambiará conforme se agreguen módulos.
 
 ```
 SVAROG_WEB_SITE_PROJECT/
@@ -128,6 +159,10 @@ SVAROG_WEB_SITE_PROJECT/
 
 > **Nota de seguridad:** el usuario administrador de MySQL solo es aceptable en desarrollo local. Antes de publicar el sitio, crea un usuario de base de datos con privilegios mínimos y saca las credenciales del código.
 
+## Documentación
+
+Este README ofrece un resumen del proyecto. La información ampliada está en la [Wiki del repositorio](https://github.com/AltdorfDev/SVAROG_WEB_SITE_PROJECT/wiki).
+
 ## Estado del desarrollo
 
 **Versión actual: `v0.2` · Módulo 4 completo.**
@@ -162,3 +197,7 @@ Una vez concluido el diplomado, el proyecto seguirá evolucionando. Una de las i
 ## Licencia
 
 Todos los derechos reservados. El código no se publica bajo una licencia de código abierto.
+
+## Créditos
+
+Proyecto desarrollado con el apoyo de [Claude](https://claude.ai), el asistente de IA de Anthropic, en tareas de programación, documentación y revisión. <img src="https://img.shields.io/badge/Claude-supported-D97757?logo=anthropic&logoColor=white" alt="Claude supported" align="center">
