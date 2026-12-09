@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-<img width="1344" height="756" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/5f81243b-0a72-4abc-851f-24b564941184" />
+<img width="1344" height="756" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/3125538f-8aa9-46ce-ab6f-83e92bcb3c89" />
 </p>
 
 ## Versión actual: v0.2
