@@ -27,20 +27,32 @@
 | **v0.1**          | Primera interfaz del proyecto: una vista mínima, sin CRUD, creada para comprobar cómo funcionaba la base de datos.                                                                                                     |
 | **v0.2** (actual) | Cierra el **Módulo 4**: conexión a la base de datos mediante PDO, CRUD completo de historias de usuario, interfaz sencilla (tablero, lista y formularios), inicio de sesión, permisos por rol y bitácora de actividad. |
 
-## Módulos del sitio
+## Módulos del proyecto
 
-El sitio completo tendrá ocho módulos. La versión 0.2 implementa el Módulo 4 y deja avances parciales en los tres primeros.
+El desarrollo sigue cinco módulos de trabajo. Cada uno aporta una parte del sitio.
 
-| Módulo                      | Descripción                                                                                            | Estado                                                             |
-| --------------------------- | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------ |
-| **1. Inicio de sesión**     | Acceso con usuario y contraseña, primer acceso con cambio de contraseña y recuperación de contraseña.  | Parcial (falta la recuperación)                                    |
-| **2. Tablero**              | Vista de las historias por estado, con alertas por color y filtros por responsable, prioridad y fecha. | Parcial (faltan filtros y banner de avisos)                        |
-| **3. Historias de usuario** | Crear, consultar, editar y eliminar historias, con comentarios y archivos adjuntos.                    | Parcial (CRUD listo; faltan comentarios y adjuntos desde el sitio) |
-| **4. Pruebas**              | Registrar resultados de pruebas, consultar su historial y revisar las fallidas pendientes.             | Pendiente                                                          |
-| **5. Despliegues**          | Autorizar (solo el líder de proyecto), registrar y consultar el historial de despliegues.              | Pendiente                                                          |
-| **6. Reportes**             | Avance general, resultados de pruebas, despliegues realizados y tareas vencidas o próximas a vencer.   | Pendiente                                                          |
-| **7. Administración**       | Gestión de usuarios, roles y permisos, bitácora de actividad y configuración de alertas.               | Pendiente                                                          |
-| **8. Mi cuenta**            | Perfil, cambio de contraseña y cierre de sesión.                                                       | Parcial (falta el perfil)                                          |
+| Módulo | Enfoque | Estado |
+|---|---|---|
+| **1. Fundamentos** | Conceptos básicos de diseño y programación web, glosario para ampliar el vocabulario técnico y bases del proyecto práctico. | Completado |
+| **2. Metodología y planeación** | Metodologías de desarrollo de sitios, cronograma de actividades, requerimientos del cliente, encuestas y bocetos de las pantallas. | Completado |
+| **3. Diseño visual** | Maquetación de las pantallas bocetadas en el módulo anterior y diseño de elementos como botones, banners y tablas. Los gráficos definitivos se integran en el último módulo. | Completado |
+| **4. Base de datos y CRUD** | Formulario de historias de usuario y CRUD sobre una base de datos relacional en MySQL. Corresponde a la **v0.2**. | **Completado** |
+| **5. Integración final** | Integración del sitio con HTML, CSS, JavaScript y frameworks, encuestas de satisfacción y manual de usuario. | Siguiente |
+
+## Módulos funcionales del sitio
+
+El sitio completo tendrá ocho módulos. La v0.2 implementa el CRUD del Módulo 3 y deja avances parciales en otros.
+
+| Módulo | Descripción | Estado |
+|---|---|---|
+| **1. Inicio de sesión** | Acceso con usuario y contraseña, primer acceso con cambio de contraseña y recuperación de contraseña. | Parcial (falta la recuperación) |
+| **2. Tablero** | Vista de las historias por estado, con alertas por color y filtros por responsable, prioridad y fecha. | Parcial (faltan filtros y banner de avisos) |
+| **3. Historias de usuario** | Crear, consultar, editar y eliminar historias, con comentarios y archivos adjuntos. | Parcial (CRUD listo; faltan comentarios y adjuntos desde el sitio) |
+| **4. Pruebas** | Registrar resultados de pruebas, consultar su historial y revisar las fallidas pendientes. | Pendiente |
+| **5. Despliegues** | Autorizar (solo el líder de proyecto), registrar y consultar el historial de despliegues. | Pendiente |
+| **6. Reportes** | Avance general, resultados de pruebas, despliegues realizados y tareas vencidas o próximas a vencer. | Pendiente |
+| **7. Administración** | Gestión de usuarios, roles y permisos, bitácora de actividad y configuración de alertas. | Pendiente |
+| **8. Mi cuenta** | Perfil, cambio de contraseña y cierre de sesión. | Parcial (falta el perfil) |
 
 ## Funcionalidades
 
@@ -68,14 +80,16 @@ El sitio completo tendrá ocho módulos. La versión 0.2 implementa el Módulo 4
 
 **Permisos por rol**
 
-| Rol                  | Alcance                               |
-| -------------------- | ------------------------------------- |
-| Desarrollador        | Ver tablero, crear y editar historias |
-| Líder de proyecto    | Lo anterior y eliminar historias      |
-| Personal de sistemas | Ver tablero                           |
-| Gerencia             | Solo consulta                         |
+El modelo de datos define los permisos completos de cada rol. En la v0.2 solo están activos los que corresponden a funciones ya implementadas.
 
-Los permisos se cargan al iniciar sesión y se verifican en cada página protegida (respuesta 403 si el rol no corresponde).
+| Rol | Permisos definidos en el modelo | Activos en la v0.2 |
+|---|---|---|
+| **Desarrollador** | Ver tablero, crear y editar historias, registrar pruebas, registrar despliegues y ver reportes | Ver tablero, crear y editar historias |
+| **Líder de proyecto** | Lo del desarrollador, más eliminar historias y autorizar despliegues | Ver tablero, crear, editar y eliminar historias |
+| **Personal de sistemas** | Ver tablero y reportes, administrar usuarios (alta y asignación de roles y permisos), configurar alertas y consultar la bitácora | Ver tablero |
+| **Gerencia** | Ver tablero y reportes (solo lectura) | Ver tablero |
+
+Los permisos se cargan al iniciar sesión y se verifican en cada página protegida (respuesta 403 si el rol no corresponde). Las funciones de administración, pruebas, despliegues y reportes llegarán en versiones posteriores.
 
 **Seguridad**
 
@@ -98,7 +112,9 @@ Los permisos se cargan al iniciar sesión y se verifican en cada página protegi
 
 - **Frontend:** incorporar JavaScript y un framework o librería de interfaz ligera (como Bootstrap o similar). La elección está por definirse.
 
-## Estructura del proyecto
+## Estructura del proyecto (v0.2)
+
+Esta es la estructura de archivos de la versión 0.2; cambiará conforme se agreguen módulos.
 
 ```
 SVAROG_WEB_SITE_PROJECT/
