@@ -24,6 +24,22 @@
 <img width="1344" height="756" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/3125538f-8aa9-46ce-ab6f-83e92bcb3c89" />
 </p>
 
+## Ramas y versiones
+
+| Rama         | Qué contiene                                                                                                                                           |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `main`       | La última versión estable y funcional del proyecto. Este README describe esa versión estable.                                                          |
+| `desarrollo` | Los cambios más recientes, las funciones nuevas en pruebas y el avance continuo. Su propio README contiene la información más reciente del desarrollo. |
+| `v0.2`       | Respaldo congelado de la entrega de la versión 0.2. No recibe cambios.                                                                                 |
+
+Lo que está en desarrollo se explica en el README de la rama `desarrollo`; lo que ya es estable, en `main`.
+
+### Cómo se versiona
+
+- Cuando una versión se declara estable, se integra a `main` y se congela en una rama propia con el número de versión (`v0.3`, `v0.4`, etc.), igual que se hizo con la `v0.2`.
+- Las ramas de versión sirven como respaldo: no se modifican después de congelarse.
+- El trabajo nuevo siempre continúa en `desarrollo`.
+
 ## Versión actual: v0.2
 
 | Versión           | Descripción                                                                                                                                                                                                            |
@@ -35,28 +51,28 @@
 
 El desarrollo sigue cinco módulos de trabajo. Cada uno aporta una parte del sitio.
 
-| Módulo | Enfoque | Estado |
-|---|---|---|
-| **1. Fundamentos** | Conceptos básicos de diseño y programación web, glosario para ampliar el vocabulario técnico y bases del proyecto práctico. | Completado |
-| **2. Metodología y planeación** | Metodologías de desarrollo de sitios, cronograma de actividades, requerimientos del cliente, encuestas y bocetos de las pantallas. | Completado |
-| **3. Diseño visual** | Maquetación de las pantallas bocetadas en el módulo anterior y diseño de elementos como botones, banners y tablas. Los gráficos definitivos se integran en el último módulo. | Completado |
-| **4. Base de datos y CRUD** | Formulario de historias de usuario y CRUD sobre una base de datos relacional en MySQL. Corresponde a la **v0.2**. | **Completado** |
-| **5. Integración final** | Integración del sitio con HTML, CSS, JavaScript y frameworks, encuestas de satisfacción y manual de usuario. | Siguiente |
+| Módulo                          | Enfoque                                                                                                                                                                      | Estado         |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
+| **1. Fundamentos**              | Conceptos básicos de diseño y programación web, glosario para ampliar el vocabulario técnico y bases del proyecto práctico.                                                  | Completado     |
+| **2. Metodología y planeación** | Metodologías de desarrollo de sitios, cronograma de actividades, requerimientos del cliente, encuestas y bocetos de las pantallas.                                           | Completado     |
+| **3. Diseño visual**            | Maquetación de las pantallas bocetadas en el módulo anterior y diseño de elementos como botones, banners y tablas. Los gráficos definitivos se integran en el último módulo. | Completado     |
+| **4. Base de datos y CRUD**     | Formulario de historias de usuario y CRUD sobre una base de datos relacional en MySQL. Corresponde a la **v0.2**.                                                            | **Completado** |
+| **5. Integración final**        | Integración del sitio con HTML, CSS, JavaScript y frameworks, encuestas de satisfacción y manual de usuario.                                                                 | Siguiente      |
 
 ## Módulos funcionales del sitio
 
 El sitio completo tendrá ocho módulos. La v0.2 implementa el CRUD del Módulo 3 y deja avances parciales en otros.
 
-| Módulo | Descripción | Estado |
-|---|---|---|
-| **1. Inicio de sesión** | Acceso con usuario y contraseña, primer acceso con cambio de contraseña y recuperación de contraseña. | Parcial (falta la recuperación) |
-| **2. Tablero** | Vista de las historias por estado, con alertas por color y filtros por responsable, prioridad y fecha. | Parcial (faltan filtros y banner de avisos) |
-| **3. Historias de usuario** | Crear, consultar, editar y eliminar historias, con comentarios y archivos adjuntos. | Parcial (CRUD listo; faltan comentarios y adjuntos desde el sitio) |
-| **4. Pruebas** | Registrar resultados de pruebas, consultar su historial y revisar las fallidas pendientes. | Pendiente |
-| **5. Despliegues** | Autorizar (solo el líder de proyecto), registrar y consultar el historial de despliegues. | Pendiente |
-| **6. Reportes** | Avance general, resultados de pruebas, despliegues realizados y tareas vencidas o próximas a vencer. | Pendiente |
-| **7. Administración** | Gestión de usuarios, roles y permisos, bitácora de actividad y configuración de alertas. | Pendiente |
-| **8. Mi cuenta** | Perfil, cambio de contraseña y cierre de sesión. | Parcial (falta el perfil) |
+| Módulo                      | Descripción                                                                                            | Estado                                                             |
+| --------------------------- | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------ |
+| **1. Inicio de sesión**     | Acceso con usuario y contraseña, primer acceso con cambio de contraseña y recuperación de contraseña.  | Parcial (falta la recuperación)                                    |
+| **2. Tablero**              | Vista de las historias por estado, con alertas por color y filtros por responsable, prioridad y fecha. | Parcial (faltan filtros y banner de avisos)                        |
+| **3. Historias de usuario** | Crear, consultar, editar y eliminar historias, con comentarios y archivos adjuntos.                    | Parcial (CRUD listo; faltan comentarios y adjuntos desde el sitio) |
+| **4. Pruebas**              | Registrar resultados de pruebas, consultar su historial y revisar las fallidas pendientes.             | Pendiente                                                          |
+| **5. Despliegues**          | Autorizar (solo el líder de proyecto), registrar y consultar el historial de despliegues.              | Pendiente                                                          |
+| **6. Reportes**             | Avance general, resultados de pruebas, despliegues realizados y tareas vencidas o próximas a vencer.   | Pendiente                                                          |
+| **7. Administración**       | Gestión de usuarios, roles y permisos, bitácora de actividad y configuración de alertas.               | Pendiente                                                          |
+| **8. Mi cuenta**            | Perfil, cambio de contraseña y cierre de sesión.                                                       | Parcial (falta el perfil)                                          |
 
 ## Funcionalidades
 
@@ -86,12 +102,12 @@ El sitio completo tendrá ocho módulos. La v0.2 implementa el CRUD del Módulo 
 
 El modelo de datos define los permisos completos de cada rol. En la v0.2 solo están activos los que corresponden a funciones ya implementadas.
 
-| Rol | Permisos definidos en el modelo | Activos en la v0.2 |
-|---|---|---|
-| **Desarrollador** | Ver tablero, crear y editar historias, registrar pruebas, registrar despliegues y ver reportes | Ver tablero, crear y editar historias |
-| **Líder de proyecto** | Lo del desarrollador, más eliminar historias y autorizar despliegues | Ver tablero, crear, editar y eliminar historias |
-| **Personal de sistemas** | Ver tablero y reportes, administrar usuarios (alta y asignación de roles y permisos), configurar alertas y consultar la bitácora | Ver tablero |
-| **Gerencia** | Ver tablero y reportes (solo lectura) | Ver tablero |
+| Rol                      | Permisos definidos en el modelo                                                                                                  | Activos en la v0.2                              |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
+| **Desarrollador**        | Ver tablero, crear y editar historias, registrar pruebas, registrar despliegues y ver reportes                                   | Ver tablero, crear y editar historias           |
+| **Líder de proyecto**    | Lo del desarrollador, más eliminar historias y autorizar despliegues                                                             | Ver tablero, crear, editar y eliminar historias |
+| **Personal de sistemas** | Ver tablero y reportes, administrar usuarios (alta y asignación de roles y permisos), configurar alertas y consultar la bitácora | Ver tablero                                     |
+| **Gerencia**             | Ver tablero y reportes (solo lectura)                                                                                            | Ver tablero                                     |
 
 Los permisos se cargan al iniciar sesión y se verifican en cada página protegida (respuesta 403 si el rol no corresponde). Las funciones de administración, pruebas, despliegues y reportes llegarán en versiones posteriores.
 
@@ -179,6 +195,16 @@ Ya implementado: conexión a la base de datos, autenticación con roles y permis
 - Rediseño de la interfaz (menú lateral, buscador y notificaciones) con la identidad visual definitiva.
 - Endurecimiento para publicación: usuario de base de datos con privilegios mínimos, HTTPS y respaldos.
 - Y mucho más: esta lista es solo el comienzo y el proyecto seguirá creciendo con nuevas funcionalidades.
+
+Además de las mejoras de alerta, panel de atención y reprogramación con historial (seguimiento en la pestaña **Issues**), se planean tres funciones más, en este orden:
+
+| Orden | Función                                                                    | Qué hará                                                                                                                               | Requisitos previos                                                                    | Estado   |
+| ----- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | -------- |
+| 1     | **Notificaciones dentro del sitio** (ícono de avisos)                      | Avisará cuando una historia venza, cuando falten 3 días para su fecha límite y cuando una prueba falle; cada aviso se marca como leído | Panel de atención y motivo de la alerta; tabla nueva de notificaciones                | Planeado |
+| 2     | **Resumen de vencidas para el líder de proyecto y gerencia** (reporte 6.4) | Mostrará las historias vencidas y próximas a vencer, con un indicador de cumplimiento de fechas                                        | Módulo de reportes (nodos 6.1 a 6.4)                                                  | Planeado |
+| 3     | **Correo automático de vencidas**                                          | Enviará por correo el resumen de historias vencidas a los responsables y al líder                                                      | Servidor de correo y tarea programada en el servidor; notificaciones dentro del sitio | Planeado |
+
+Las funciones se desarrollan por bloques de planeación (sprints) y cada una se abre como un issue antes de iniciarse.
 
 ## Visión a futuro
 
